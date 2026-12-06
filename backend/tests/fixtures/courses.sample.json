@@ -1,0 +1,68 @@
+[
+  {
+    "code": "COMPSCI 1MD3",
+    "title": "Introduction to Programming",
+    "description": "intro programming fundamentals with python",
+    "units": 3,
+    "level": 1,
+    "prereq": "",
+    "antireq": "",
+    "popularity_score": 0.95,
+    "recency_score": 0.82
+  },
+  {
+    "code": "COMPSCI 2ML3",
+    "title": "Machine Learning Foundations",
+    "description": "machine learning machine learning supervised models neural data",
+    "units": 3,
+    "level": 2,
+    "prereq": "COMPSCI 1MD3",
+    "antireq": "",
+    "popularity_score": 0.56,
+    "recency_score": 0.61
+  },
+  {
+    "code": "COMPSCI 2AI4",
+    "title": "Applied AI Systems",
+    "description": "applied ai machine learning neural networks and deployment",
+    "units": 3,
+    "level": 2,
+    "prereq": "COMPSCI 1MD3",
+    "antireq": "",
+    "popularity_score": 0.55,
+    "recency_score": 0.63
+  },
+  {
+    "code": "COMPSCI 2DB3",
+    "title": "Database Systems",
+    "description": "database systems sql transactions indexing backend data engineering",
+    "units": 3,
+    "level": 2,
+    "prereq": "COMPSCI 1MD3",
+    "antireq": "",
+    "popularity_score": 0.54,
+    "recency_score": 0.57
+  },
+  {
+    "code": "COMPSCI 3RL3",
+    "title": "Reinforcement Learning",
+    "description": "reinforcement learning agents policy gradients advanced machine learning",
+    "units": 3,
+    "level": 3,
+    "prereq": "COMPSCI 2ML3",
+    "antireq": "",
+    "popularity_score": 0.45,
+    "recency_score": 0.58
+  },
+  {
+    "code": "HISTORY 1A03",
+    "title": "World History",
+    "description": "ancient civilizations social history and world cultures",
+    "units": 3,
+    "level": 1,
+    "prereq": "",
+    "antireq": "",
+    "popularity_score": 0.38,
+    "recency_score": 0.40
+  }
+]

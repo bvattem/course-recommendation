@@ -1,0 +1,12 @@
+{
+    "users":  {
+                  "student_demo":  [
+                                       {
+                                           "course_code":  "HTHSCI 1M03",
+                                           "event_type":  "dismiss",
+                                           "timestamp":  "2026-04-11T22:12:42.533623+00:00"
+                                       }
+                                   ]
+              },
+    "version":  1
+}

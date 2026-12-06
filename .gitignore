@@ -1,0 +1,40 @@
+node_modules/
+dist/
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# Python caches/venv
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+backend/.venv/
+
+# Local pytest temp dirs seen in this repo
+pytest-cache-files-*/
+.pytest_local_data/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Pytest temp dir configured in pytest.ini
+backend/tests/.pytest_tmp/
+.coverage
+htmlcov/
+
+# Editors
+.vscode/
+.idea/
+
+# Local scratch kept out of the repo
+_do_not_upload/

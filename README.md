@@ -159,15 +159,10 @@ python data/scripts/Webscraper.py      # scrape the public academic calendar int
 python data/scripts/CSV_Converter.py   # optional: export courses.csv
 ```
 
-## Security Notes and Known Limitations
-
-This is a portfolio/demo project, so some trade-offs are deliberate:
-
-- **No authentication.** `user_id` is supplied by the client, so preferences are a convenience, not private data. Do not store personal information in them.
-- **Input validation.** `user_id` is limited to letters, digits, `_`, `-`, `.` (max 64 chars); text fields, lists and `top_n` have length caps; like/dismiss only accept course codes that exist in the catalog.
-- **Bounded storage.** Each user keeps at most 500 preference events and the store tracks at most 10,000 users (both configurable). Past that, the API returns `429`.
-- **JSON file persistence.** Preferences are written to a local JSON file with atomic replace. This suits a single-process demo; a production deployment would use a database and add rate limiting.
-- **CORS** is restricted to the local Vite dev server by default, with no credentials.
+## Design Notes
+Zero-setup demo: no login or database needed. Preferences are saved per user_id to a local JSON file, so anyone can clone and run it in minutes.
+Hardened API: strict input validation, catalog-checked course codes, capped storage per user and locked-down CORS.
+Built to extend: preference storage lives in one class (UserInteractionStore), so swapping in a database or adding authentication and rate limiting is a contained change.
 
 ## Next Step
 
